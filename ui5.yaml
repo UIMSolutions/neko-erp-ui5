@@ -1,0 +1,11 @@
+specVersion: "4.0"
+metadata:
+  name: neko.erp.inventory
+type: application
+framework:
+  name: OpenUI5
+  version: "1.120.51"
+  libraries:
+    - name: sap.ui.core
+    - name: sap.m
+    - name: themelib_sap_fiori_3

@@ -1,0 +1,22 @@
+{
+  "welcomeFile": "/index.html",
+  "authenticationMethod": "route",
+  "routes": [
+    {
+      "source": "^/(api/v1/warehouses)$",
+      "target": "/$1",
+      "destination": "neko-erp",
+      "authenticationType": "xsuaa",
+      "csrfProtection": true,
+      "httpMethods": [
+        "GET"
+      ]
+    },
+    {
+      "source": "^/(.*)$",
+      "target": "$1",
+      "localDir": "dist",
+      "authenticationType": "xsuaa"
+    }
+  ]
+}

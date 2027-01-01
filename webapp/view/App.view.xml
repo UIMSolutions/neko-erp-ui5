@@ -1,0 +1,21 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" displayBlock="true"
+  controllerName="neko.erp.inventory.controller.App">
+  <App><Page title="{i18n>title}" class="sapUiResponsiveContentPadding">
+    <headerContent><Button icon="sap-icon://refresh" tooltip="{i18n>refresh}" press=".onRefresh"/></headerContent>
+    <content>
+      <MessageStrip type="Error" showIcon="true" visible="{= !!${/error} }" text="{/error}"/>
+      <Table items="{/rows}" busy="{/busy}" growing="true" noDataText="{i18n>empty}"
+        visible="{= !${/error} }" headerText="{i18n>warehouses}">
+        <columns>
+          <Column><Text text="{i18n>warehouse}"/></Column>
+          <Column minScreenWidth="Tablet" demandPopin="true"><Text text="{i18n>org}"/></Column>
+          <Column hAlign="End"><Text text="{i18n>status}"/></Column>
+        </columns>
+        <items><ColumnListItem><cells>
+          <ObjectIdentifier title="{name}" text="{number}"/>
+          <Text text="{organization}"/><ObjectStatus text="{status}"/>
+        </cells></ColumnListItem></items>
+      </Table>
+    </content>
+  </Page></App>
+</mvc:View>
