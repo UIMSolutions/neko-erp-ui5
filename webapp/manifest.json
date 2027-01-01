@@ -1,0 +1,19 @@
+{
+  "_version": "1.60.0",
+  "sap.app": {
+    "id": "neko.erp.inventory",
+    "type": "application",
+    "title": "{{title}}",
+    "i18n": {"bundleUrl":"i18n/i18n.properties","supportedLocales":["","de"],"fallbackLocale":""},
+    "applicationVersion": {"version":"0.1.0"},
+    "dataSources": {"warehouses": {"uri":"/api/v1/warehouses","type":"JSON"}}
+  },
+  "sap.ui": {"technology":"UI5","deviceTypes":{"desktop":true,"tablet":true,"phone":true}},
+  "sap.ui5": {
+    "rootView": {"viewName":"neko.erp.inventory.view.App","type":"XML","id":"app","async":true},
+    "dependencies": {"minUI5Version":"1.120.0","libs":{"sap.m":{},"sap.ui.core":{}}},
+    "models": {"i18n":{"type":"sap.ui.model.resource.ResourceModel","settings":{
+      "bundleName":"neko.erp.inventory.i18n.i18n","supportedLocales":["","de"],"fallbackLocale":""
+    }}}
+  }
+}
